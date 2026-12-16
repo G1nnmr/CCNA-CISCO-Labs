@@ -1,7 +1,5 @@
 # CCNA-network-labs
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-Labs-1BA0D7?style=flat&logo=cisco&logoColor=white)
-![Focus](https://img.shields.io/badge/Focus-IT_Support_%26_Network_Engineering-0A66C2?style=flat)
-![Status](https://img.shields.io/badge/Status-Active_Labbing-2EA44F?style=flat
 
 A hands-on lab repository documenting my daily progress toward becoming a Network Engineer and IT Infrastructure Specialist. Through diverse Cisco Packet Tracer scenarios, I build practical muscle memory in topology design, CLI configuration, connectivity verification, and systematic troubleshooting.
 
