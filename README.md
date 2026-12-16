@@ -1,29 +1,19 @@
-# CCNA-network-labs
+# CCNA Network Labs
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-Labs-1BA0D7?style=flat&logo=cisco&logoColor=white)
 
-A hands-on labs in Cisco packet tracer documenting my daily progress, practicing diverse network topology scenarios and building practical muscle memory in topology design, CLI configuration, connectivity verification, and systematic troubleshooting.
+Hands-on Cisco Packet Tracer labs documenting daily practice in network topology design, IOS CLI configuration, connectivity verification, and systematic troubleshooting for Technical Support and Network Engineer Associate roles.
 
----
+## Workflow
+1. **Design:** Plan IP subnets, VLANs, and device roles before cabling.
+2. **Configure:** Apply baseline IOS settings, routing/switching protocols, and security controls.
+3. **Verify:** Validate reachability and state tables using `show`, `ping`, `traceroute`, and `arp`.
+4. **Troubleshoot:** Isolate and resolve injected Layer 1–3 faults from symptoms to root cause.
 
-## 🎯 Lab Workflow
+## Lab Index
 
-Every lab in this repository is sourced from varied training materials, enterprise scenarios, and self-built topologies to expose me to different network designs and failure modes. For each lab, I follow a strict engineering workflow:
-
-1. **Analyze the Topology:** Identify subnets, VLANs, and traffic paths before configuring devices.
-2. **Configure & Secure:** Build clean switching, routing, IP services, and basic security controls.
-3. **Verify Connectivity:** Prove reachability using `show` commands, `ping`, and `traceroute`—not just green link lights.
-4. **Break & Troubleshoot:** Troubleshoot misconfigurations to build fast, methodical fault-isolation habits.
-
----
-
-## 📂 Topics & Labs
-
-| # | Topic | Folder |
-| :--- | :--- | :--- | 
-| **01** | **Switching & VLANs** | [Open Folder](./01-switching-and-vlans/README.md) |
-| **02** | **Routing & OSPF** | [Open Folder](./02-routing-and-ospf/README.md) |
-| **03** | **ACLs & NAT** | | [Open Folder](./03-acls-and-nat/README.md) |
-| **04** | **DHCP, DNS & Services** | | [Open Folder](./04-dhcp-dns-services/README.md) |
-| **05** | **Security & Troubleshooting** | | [Open Folder](./05-security-and-troubleshooting/README.md) |
-
----
+| # | Topic | Lab File | Status |
+| :--- | :--- | :--- | :--- |
+| **#01** | Switching, 802.1Q Trunking & Router-on-a-Stick | [`labs/01-vlan-trunking-roas.md`](./labs/01-vlan-trunking-roas.md) | Completed |
+| **#02** | Single-Area OSPF (`Area 0`) & Routing Verification | [`labs/02-ospf-single-area.md`](./labs/02-ospf-single-area.md) | In Progress |
+| **#03** | DHCP Relay (`ip helper-address`) & PAT Overload | [`labs/03-dhcp-relay-pat.md`](./labs/03-dhcp-relay-pat.md) | Planned |
+| **#04** | Standard/Extended ACLs, Port Security & SSH | [`labs/04-acls-port-security.md`](./labs/04-acls-port-security.md) | Planned |
