@@ -1,7 +1,7 @@
 # CCNA Network Labs
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-Labs-1BA0D7?style=flat&logo=cisco&logoColor=white)
 
-Hands-on Cisco Packet Tracer labs documenting daily practice in network topology design, IOS CLI configuration, connectivity verification, and systematic troubleshooting for Technical Support and Network Engineer Associate roles.
+Hands-on Cisco Packet Tracer labs scenarios documenting daily practice in network topology design, IOS CLI configuration, connectivity verification, and troubleshooting enterprise network diagnostics. Every lab in this repository is sourced from varied training materials, enterprise scenarios, and self-built topologies to expose me to different network designs and failure modes.
 
 ## 🎯 Workflow
 1. **Design:** Plan IP subnets, VLANs, and device roles before cabling.
