@@ -22,9 +22,9 @@ Every lab in this repository is sourced from varied training materials, enterpri
 
 | Folder | Focus | Key Protocols | Link |
 | :--- | :--- | :--- | :--- |
-| `01-switching-and-vlans` | Layer 2 switching & segmentation | VLANs, 802.1Q Trunks, Inter-VLAN Routing, STP | [Open Folder](./01-switching-and-vlans/README.md) |
-| `02-routing-ospf-static` | IPv4/IPv6 routing & path selection | VLSM, Static Routes, Single-Area OSPF | [Open Folder](./02-routing-ospf-static/README.md) |
-| `03-acl-and-nat` | Traffic filtering & address translation | Standard/Extended ACLs, Static NAT, PAT | [Open Folder](./03-acl-and-nat/README.md) |
-| `04-dhcp-dns-services` | Core network & management services | DHCP Relay, DNS, NTP, Syslog, CDP/LLDP | [Open Folder](./04-dhcp-dns-services/README.md) |
-| `05-network-security-and-troubleshooting` | Hardening & fault isolation | Port Security, DHCP Snooping, Broken-to-Fixed Labs | [Open Folder](./05-network-security-and-troubleshooting/README.md) |
+| `01. Switching and vlans` | Layer 2 switching & segmentation | VLANs, 802.1Q Trunks, Inter-VLAN Routing, STP | [Open Folder](./01-switching-and-vlans/README.md) |
+| `02. Routing OSPF static` | IPv4/IPv6 routing & path selection | VLSM, Static Routes, Single-Area OSPF | [Open Folder](./02-routing-ospf-static/README.md) |
+| `03. ACL and NAT` | Traffic filtering & address translation | Standard/Extended ACLs, Static NAT, PAT | [Open Folder](./03-acl-and-nat/README.md) |
+| `04. DHCP-DNS Services` | Core network & management services | DHCP Relay, DNS, NTP, Syslog, CDP/LLDP | [Open Folder](./04-dhcp-dns-services/README.md) |
+| `05. Network security and troubleshooting` | Hardening & fault isolation | Port Security, DHCP Snooping, Broken-to-Fixed Labs | [Open Folder](./05-network-security-and-troubleshooting/README.md) |
 
