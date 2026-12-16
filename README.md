@@ -18,8 +18,8 @@ Every lab in this repository is sourced from varied training materials, enterpri
 
 ## 📂 Topics & Labs
 
-| # | Topic || Folder |
-| :--- | :--- | :--- | :--- |
+| # | Topic | Folder |
+| :--- | :--- | :--- | 
 | **01** | **Switching & VLANs** | [Open Folder](./01-switching-and-vlans/README.md) |
 | **02** | **Routing & OSPF** | [Open Folder](./02-routing-and-ospf/README.md) |
 | **03** | **ACLs & NAT** | | [Open Folder](./03-acls-and-nat/README.md) |
