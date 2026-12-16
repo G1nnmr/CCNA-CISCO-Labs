@@ -3,13 +3,13 @@
 
 Hands-on Cisco Packet Tracer labs documenting daily practice in network topology design, IOS CLI configuration, connectivity verification, and systematic troubleshooting for Technical Support and Network Engineer Associate roles.
 
-## Workflow
+## 🎯 Workflow
 1. **Design:** Plan IP subnets, VLANs, and device roles before cabling.
 2. **Configure:** Apply baseline IOS settings, routing/switching protocols, and security controls.
 3. **Verify:** Validate reachability and state tables using `show`, `ping`, `traceroute`, and `arp`.
 4. **Troubleshoot:** Isolate and resolve injected Layer 1–3 faults from symptoms to root cause.
 
-## Lab Index
+## 📂 Lab Index
 
 | # | Topic | Lab File | Status |
 | :--- | :--- | :--- | :--- |
