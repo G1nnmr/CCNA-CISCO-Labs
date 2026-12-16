@@ -22,7 +22,7 @@ Every lab in this repository is sourced from varied training materials, enterpri
 
 | Folder | Focus | Key Protocols | Link |
 | :--- | :--- | :--- | :--- |
-| `01.Switching and VLANS` | Layer 2 switching & segmentation | VLANs, 802.1Q Trunks, Inter-VLAN Routing, STP | [Open Folder](./`01. Switching and VLANS`/README.md) |
+| `01.Switching and VLANS` | Layer 2 switching & segmentation | VLANs, 802.1Q Trunks, Inter-VLAN Routing, STP | (./`Switching and VLANS`/README.md) |
 | `02.Routing OSPF static` | IPv4/IPv6 routing & path selection | VLSM, Static Routes, Single-Area OSPF | [Open Folder](./02-routing-ospf-static/README.md) |
 | `03.ACL and NAT` | Traffic filtering & address translation | Standard/Extended ACLs, Static NAT, PAT | [Open Folder](./03-acl-and-nat/README.md) |
 | `04.DHCP-DNS Services` | Core network & management services | DHCP Relay, DNS, NTP, Syslog, CDP/LLDP | [Open Folder](./04-dhcp-dns-services/README.md) |
