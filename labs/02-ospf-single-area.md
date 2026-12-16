@@ -1,6 +1,6 @@
 # #02 — Single-Area OSPF (`Area 0`) & Routing Verification
 
-[← Back to Lab Index](../README.md)
+[← Back to Topic & Labs](../README.md)
 
 ## Overview
 Configure multi-router IPv4 reachability using single-area OSPF (`process 1`, `area 0`) across point-to-point links and LAN segments, then verify neighbor adjacency and routing table convergence.
