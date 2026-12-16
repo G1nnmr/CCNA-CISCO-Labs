@@ -1,4 +1,4 @@
-# CCNA Cisco Labs
+# Cisco CCNA Labs
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-Labs-1BA0D7?style=flat&logo=cisco&logoColor=white)
 
 Hands-on Cisco Packet Tracer labs scenarios documenting daily practice in network topology design, IOS CLI configuration, connectivity verification, and troubleshooting enterprise network diagnostics. 
